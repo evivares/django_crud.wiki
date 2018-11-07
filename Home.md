@@ -9,4 +9,4 @@ This is my attempt to learn the Django web development framework from installing
 2. Python 3.6.x or higher
 
 ## Usage: 
-This project is intended as a learning resource and to hopefully be a good reference and starting point for people like me who are interested in learning Django and creating their own project and app.
+This project is intended as a learning resource and to hopefully be a good reference and starting point for people like me who are interested in learning Django and creating their own project and app and deploying it onto an Apache server hosted within their home network. This does not include setting up port forwarding.
