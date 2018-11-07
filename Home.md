@@ -13,3 +13,4 @@ This project is intended as a learning resource and to hopefully be a good refer
 
 ## Outputs:
 ![](https://github.com/evivares/django_crud/blob/master/home.png)
+![](https://github.com/evivares/django_crud/blob/master/new_update.png)
