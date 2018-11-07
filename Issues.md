@@ -6,7 +6,6 @@ Cannot define multiple listeners on the same ip:port
 `$ sudo apt-get update
 $ sudo apt-get install python-pip apache2 libapache2-mod-wsgi`
 
-
 ### When using Python 3.x,
 `$ sudo apt-get update`
 `$ sudo apt-get install python3-pip apache2 libapache2-mod-wsgi-py3`
